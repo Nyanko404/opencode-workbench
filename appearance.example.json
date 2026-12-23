@@ -1,0 +1,7 @@
+{
+  "theme": "workbench-graphite:graphite",
+  "appearance": "dark",
+  "sidebarWidth": 282,
+  "fontSize": 15,
+  "wrapCodeBlocks": true
+}

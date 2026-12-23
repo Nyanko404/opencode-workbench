@@ -1,0 +1,7 @@
+id = "workbench-graphite"
+name = "Graphite · 石墨"
+version = "1.0.0"
+contract = "1.22"
+entry = "init.ts"
+description = "OpenCode Desktop 的深色與淺色石墨主題"
+capabilities = []
