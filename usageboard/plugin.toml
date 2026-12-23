@@ -1,0 +1,7 @@
+id = "usageboard"
+name = "Token 用量與額度"
+version = "1.4.1"
+contract = "1.22"
+entry = "init.ts"
+description = "使用本機 Python 統計 OpenCode 用量並透過 Claude Code、Codex CLI 查詢剩餘額度與 GitHub 額度"
+capabilities = ["process"]

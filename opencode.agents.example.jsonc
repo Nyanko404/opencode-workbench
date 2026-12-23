@@ -1,0 +1,147 @@
+{
+  "default_agent": "代我核准",
+  "agents": {
+    "代我核准": {
+      "mode": "primary",
+      "description": "允許一般專案讀寫，其他操作依專案核准。",
+      "permissions": [
+        {
+          "action": "*",
+          "resource": "*",
+          "effect": "ask"
+        },
+        {
+          "action": "read",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "glob",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "grep",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "question",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "edit",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "edit",
+          "resource": "*.env",
+          "effect": "ask"
+        },
+        {
+          "action": "edit",
+          "resource": "*.env.*",
+          "effect": "ask"
+        },
+        {
+          "action": "edit",
+          "resource": "opencode.json",
+          "effect": "ask"
+        },
+        {
+          "action": "edit",
+          "resource": "opencode.jsonc",
+          "effect": "ask"
+        },
+        {
+          "action": "edit",
+          "resource": "AGENTS.md",
+          "effect": "ask"
+        },
+        {
+          "action": "edit",
+          "resource": ".git/*",
+          "effect": "ask"
+        },
+        {
+          "action": "edit",
+          "resource": ".opencode/*",
+          "effect": "ask"
+        },
+        {
+          "action": "read",
+          "resource": "*.env",
+          "effect": "ask"
+        },
+        {
+          "action": "read",
+          "resource": "*.env.*",
+          "effect": "ask"
+        },
+        {
+          "action": "external_directory",
+          "resource": "*",
+          "effect": "ask"
+        }
+      ]
+    },
+    "要求核准": {
+      "mode": "primary",
+      "description": "一般讀取可直接進行，其他操作先詢問。",
+      "permissions": [
+        {
+          "action": "*",
+          "resource": "*",
+          "effect": "ask"
+        },
+        {
+          "action": "read",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "glob",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "grep",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "skill",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "question",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "read",
+          "resource": "*.env",
+          "effect": "ask"
+        },
+        {
+          "action": "read",
+          "resource": "*.env.*",
+          "effect": "ask"
+        },
+        {
+          "action": "external_directory",
+          "resource": "*",
+          "effect": "ask"
+        }
+      ]
+    }
+  }
+}

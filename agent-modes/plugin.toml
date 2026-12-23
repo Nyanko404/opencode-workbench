@@ -1,0 +1,7 @@
+id = "workbench-agent-modes"
+name = "核准模式"
+version = "1.0.0"
+contract = "1.22"
+entry = "init.ts"
+description = "從 OpenCode 輸入區切換專案代理"
+capabilities = []
